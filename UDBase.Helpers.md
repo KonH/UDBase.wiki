@@ -1,3 +1,17 @@
+## `BaseRangeDrawer`
+
+```csharp
+public class UDBase.Helpers.BaseRangeDrawer
+
+```
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `void` | OnGUI(`Rect` position, `SerializedProperty` property, `GUIContent` label) |  | 
+
+
 ## `FloatRange`
 
 Float range helper class for work with values in specific range
