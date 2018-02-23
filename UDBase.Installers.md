@@ -11,20 +11,20 @@ Fields
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `String` | FileName |  | 
-| `Boolean` | OverrideIsEditor |  | 
-| `RuntimePlatform` | OverridePlatform |  | 
-| `String` | OverrideType |  | 
-| `BuildTypeSource` | Source |  | 
-| `String` | Type |  | 
-| `Boolean` | UseOverrides |  | 
+| `String` | FileName | What file is used in resources if Source = FromResources | 
+| `Boolean` | OverrideIsEditor | Overriden 'in editor' value in editor | 
+| `RuntimePlatform` | OverridePlatform | Overriden platform in editor | 
+| `String` | OverrideType | Overriden type in editor | 
+| `BuildTypeSource` | Source | Where is your build type? | 
+| `String` | Type | Current build type if Source = FromSettings | 
+| `Boolean` | UseOverrides | Use overriden values in editor | 
 
 
 Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | InstallBindings() |  | 
+| `void` | InstallBindings() | Creates and bind current build type | 
 
 
 ## `UDBaseInstaller`
@@ -71,7 +71,7 @@ Methods
 | `void` | AddUnityLogger(`Settings` settings) |  | 
 | `void` | AddVisualLogger(`Settings` settings) |  | 
 | `void` | AddWebLeaderboards(`Settings` settings) |  | 
-| `void` | Init(`BuildType` buildType) |  | 
+| `void` | Init(`BuildType` buildType) | Init with dependencies | 
 
 
 ## `UDBaseSceneInstaller`

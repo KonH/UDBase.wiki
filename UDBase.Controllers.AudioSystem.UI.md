@@ -11,14 +11,14 @@ Fields
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `ChannelSettings` | Settings |  | 
+| `ChannelSettings` | Settings | Channel which volume will be changed | 
 
 
 Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Init(`IAudio` audio, `IEvent` events) |  | 
+| `void` | Init(`IAudio` audio, `IEvent` events) | Init with dependencies | 
 
 
 ## `AudioToggleButton`
@@ -34,15 +34,15 @@ Fields
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `GameObject` | ActiveItem |  | 
-| `GameObject` | MutedItem |  | 
-| `ChannelSettings` | Settings |  | 
+| `GameObject` | ActiveItem | Item to activate when channel is unmuted | 
+| `GameObject` | MutedItem | Item to activate when channel is muted | 
+| `ChannelSettings` | Settings | Channel which will be muted | 
 
 
 Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Init(`IAudio` audio, `IEvent` events) |  | 
+| `void` | Init(`IAudio` audio, `IEvent` events) | Init with dependencies | 
 
 

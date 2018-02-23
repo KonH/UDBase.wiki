@@ -11,6 +11,6 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Init(`IUser` user, `IEvent` events) |  | 
+| `void` | Init(`IUser` user, `IEvent` events) | Init with dependencies | 
 
 

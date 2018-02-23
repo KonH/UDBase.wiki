@@ -20,7 +20,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Init(`AsyncLoadHelper` helper) |  | 
+| `void` | Init(`AsyncLoadHelper` helper) | Init with dependencies | 
 
 
 ## `SceneLoadButton`
@@ -36,14 +36,14 @@ Fields
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `String` | Name |  | 
+| `String` | Name | Scene name to load on click | 
 
 
 Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Init(`IScene` scene) |  | 
+| `void` | Init(`IScene` scene) | Init with dependencies | 
 | `Boolean` | IsInteractable() |  | 
 | `Boolean` | IsVisible() |  | 
 | `void` | OnClick() |  | 
@@ -70,7 +70,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Init(`IScene` scene) |  | 
+| `void` | Init(`IScene` scene) | Init with dependencies | 
 | `Boolean` | IsInteractable() |  | 
 | `Boolean` | IsVisible() |  | 
 | `void` | OnClick() |  | 

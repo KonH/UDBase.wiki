@@ -11,12 +11,12 @@ Fields
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Boolean` | AutoPlay |  | 
-| `Single` | Duration |  | 
-| `Ease` | Ease |  | 
-| `Vector3` | EndValue |  | 
-| `Int32` | Loops |  | 
-| `RotateMode` | Mode |  | 
+| `Boolean` | AutoPlay | Starts automatically? | 
+| `Single` | Duration | Full rotation time | 
+| `Ease` | Ease | DOTween ease mode | 
+| `Vector3` | EndValue | End rotation value | 
+| `Int32` | Loops | How many loops required? (-1 = unlimited) | 
+| `RotateMode` | Mode | DOTween rotation mode | 
 
 
 Methods

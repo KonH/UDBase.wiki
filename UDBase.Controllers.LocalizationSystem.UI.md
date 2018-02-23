@@ -11,7 +11,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Init(`ILocalization` locale, `IEvent` events) |  | 
+| `void` | Init(`ILocalization` locale, `IEvent` events) | Init with dependencies | 
 | `void` | UpdateArguments(`String[]` arguments) | Change only localization arguments | 
 | `void` | UpdateKey(`String` key) | Change only localization key | 
 | `void` | UpdateValues(`String` key, `String[]` arguments) | Change both localization key and arguments | 
@@ -30,14 +30,14 @@ Fields
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `SystemLanguage` | Language |  | 
+| `SystemLanguage` | Language | Language to set in ILocalization when clicked | 
 
 
 Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Init(`ILocalization` localization, `IEvent` events) |  | 
+| `void` | Init(`ILocalization` localization, `IEvent` events) | Init with dependencies | 
 | `Boolean` | IsInteractable() |  | 
 | `Boolean` | IsVisible() |  | 
 | `void` | OnClick() |  | 

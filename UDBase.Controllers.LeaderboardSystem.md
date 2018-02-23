@@ -66,6 +66,7 @@ Methods
 
 ## `WebLeaderboard`
 
+Leaderboard implementation uses web server with API described here:  https://github.com/KonH/LeaderboardService    Examples:  Get scores:  GET {url}/api/Score/top/{game}?max={max}&amp;param={param}&amp;version={version}    Post scores:  POST {url}/api/Score/  {  "game": "{game}",  "version": "{version}",  "param": "{param}",  "score": {playerScore},  "user": "{playerName}",  }    For authorization Basic Auth is used by default
 ```csharp
 public class UDBase.Controllers.LeaderboardSystem.WebLeaderboard
     : ILogContext, ILeaderboard

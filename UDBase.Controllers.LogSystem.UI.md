@@ -59,6 +59,6 @@ Methods
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `void` | AddMessage(`LogType` type, `ILogContext` context, `String` msg) | Add given message to log handler to display in visual overlay | 
-| `void` | Init(`Settings` settings) |  | 
+| `void` | Init(`Settings` settings) | Init with dependencies | 
 
 

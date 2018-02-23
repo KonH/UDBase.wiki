@@ -25,6 +25,7 @@ Static Methods
 
 ## `NetUtils`
 
+Utility to perform web requests
 ```csharp
 public class UDBase.Utils.NetUtils
     : MonoBehaviour, ILogContext
@@ -35,21 +36,21 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | AddHeader(`UnityWebRequest` request, `String` name, `String` value) |  | 
-| `void` | AddHeaders(`UnityWebRequest` request, `Dictionary<String, String>` headers) |  | 
-| `String` | CreateBasicAuthorization(`String` userName, `String` userPassword) |  | 
-| `void` | SendDeleteRequest(`String` url, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) |  | 
-| `void` | SendGetRequest(`String` url, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) |  | 
-| `void` | SendJsonPostRequest(`String` url, `String` data, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) |  | 
-| `void` | SendPostRequest(`String` url, `String` data, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) |  | 
-| `void` | SendRequest(`UnityWebRequest` request, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) |  | 
+| `void` | AddHeader(`UnityWebRequest` request, `String` name, `String` value) | Add given header to request | 
+| `void` | AddHeaders(`UnityWebRequest` request, `Dictionary<String, String>` headers) | Add given headers to request | 
+| `String` | CreateBasicAuthorization(`String` userName, `String` userPassword) | Creates the basic authorization header value by user name and password | 
+| `void` | SendDeleteRequest(`String` url, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) | Sends the delete request | 
+| `void` | SendGetRequest(`String` url, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) | Sends the get request | 
+| `void` | SendJsonPostRequest(`String` url, `String` data, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) | Sends the post request with 'application/json' contentType | 
+| `void` | SendPostRequest(`String` url, `String` data, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) | Sends the post request | 
+| `void` | SendRequest(`UnityWebRequest` request, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) | Sends the request | 
 
 
 Static Fields
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Single` | DefaultTimeout |  | 
+| `Single` | DefaultTimeout | Default request timeout value | 
 
 
 ## `PlayerPrefsUtils`
@@ -122,6 +123,7 @@ Static Methods
 
 ## `WebClient`
 
+HetUtils wrapper to send web requests with authorization
 ```csharp
 public class UDBase.Utils.WebClient
 
@@ -131,18 +133,19 @@ Properties
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Boolean` | HasAuthorization |  | 
-| `Boolean` | InProgress |  | 
+| `Boolean` | HasAuthorization | Is client authorized? | 
+| `Boolean` | InProgress | Is any request in progress | 
 
 
 Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | ApplyAuthHeader(`String` value) |  | 
-| `void` | SendDeleteRequest(`String` url, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) |  | 
-| `void` | SendGetRequest(`String` url, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) |  | 
-| `void` | SendJsonPostRequest(`String` url, `String` data, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) |  | 
-| `void` | SendPostRequest(`String` url, `String` data, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) |  | 
+| `void` | AddUserData(`String` userName, `String` userPassword) | Adds the user name and password to use with this client | 
+| `void` | ApplyAuthHeader(`String` value) | Adds auth header value | 
+| `void` | SendDeleteRequest(`String` url, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) | Sends the delete request | 
+| `void` | SendGetRequest(`String` url, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) | Sends the get request | 
+| `void` | SendJsonPostRequest(`String` url, `String` data, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) | Sends the json post request | 
+| `void` | SendPostRequest(`String` url, `String` data, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) | Sends the post request. | 
 
 

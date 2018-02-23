@@ -99,20 +99,12 @@ Fields
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `List<ContentId>` | Items |  | 
-
-
-Methods
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `void` | Add(`ContentId` contentId) |  | 
-| `void` | Remove(`ContentId` contentId) |  | 
+| `List<ContentId>` | Items | All items in config | 
 
 
 ## `ContentConfigCache`
 
-Content setup cache
+Content config cache, internal structure
 ```csharp
 public class UDBase.Controllers.ContentSystem.ContentConfigCache
     : ScriptableObject
@@ -137,7 +129,7 @@ Methods
 
 ## `ContentDescription`
 
-Content setup cache item
+Content cache item
 ```csharp
 public class UDBase.Controllers.ContentSystem.ContentDescription
 
@@ -178,7 +170,7 @@ Methods
 
 ## `ContentId`
 
-Content asset, which used is ContentConfig
+Content asset, which created in ContentConfig and used in IContent methods
 ```csharp
 public class UDBase.Controllers.ContentSystem.ContentId
     : ScriptableObject
@@ -224,7 +216,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Init(`List<IContent>` loaders) |  | 
+| `void` | Init(`List<IContent>` loaders) | Init with dependencies | 
 
 
 ## `ContentLoadType`

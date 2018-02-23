@@ -60,7 +60,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Init(`IAudio` audio, `List<IContent>` loaders) |  | 
+| `void` | Init(`IAudio` audio, `List<IContent>` loaders) | Init with dependencies | 
 | `void` | Pause() | Pause playing sound | 
 | `void` | Play(`Boolean` force = False) | Play the current assigned sound (force is allows to skip Delay) | 
 | `void` | Stop() | Stop playing sound | 
@@ -80,7 +80,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Init(`IAudio` audio, `Settings` settings) |  | 
+| `void` | Init(`IAudio` audio, `Settings` settings) | Init with dependencies | 
 | `void` | Play(`String` key, `AudioClip` clip, `Boolean` loop, `Single` delay, `String` channelName) |  | 
 | `void` | StopLoop(`String` key) |  | 
 
