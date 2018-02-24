@@ -68,6 +68,7 @@ Methods
 | `void` | AddSaveUser() |  | 
 | `void` | AddSingleFileLocalizationParser(`Settings` settings) |  | 
 | `void` | AddSound(`Settings` settings) |  | 
+| `void` | AddUnityAnalytics() |  | 
 | `void` | AddUnityLogger(`Settings` settings) |  | 
 | `void` | AddVisualLogger(`Settings` settings) |  | 
 | `void` | AddWebLeaderboards(`Settings` settings) |  | 

@@ -84,7 +84,7 @@ Methods
 
 ```csharp
 public class UDBase.UI.Common.OverlayFactory
-    : Factory<GameObject, UIOverlay>, IFactory, IPlaceholderFactory, IFactory<GameObject, UIOverlay>, IValidatable
+    : Factory<GameObject, UIOverlay>, IValidatable, IFactory, IPlaceholderFactory, IFactory<GameObject, UIOverlay>
 
 ```
 

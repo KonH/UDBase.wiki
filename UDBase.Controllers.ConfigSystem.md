@@ -11,7 +11,7 @@ public class UDBase.Controllers.ConfigSystem.Config
 Config controller, which uses JSON file serialization via Fullserializer
 ```csharp
 public class UDBase.Controllers.ConfigSystem.FsJsonResourcesConfig
-    : ILogContext, IConfig
+    : IConfig, ILogContext
 
 ```
 

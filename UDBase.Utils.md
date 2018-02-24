@@ -87,6 +87,21 @@ Static Methods
 | `Int32` | RangeExcluded(`Int32` min, `Int32` max, `Int32[]` exclusions) | Returns random value in [min, max] interval without exclusion items  Throws InvalidOperationException when all items is excluded | 
 
 
+## `StringFunctor`
+
+Utility class to hold string function, that called only when ToString() is called.  Useful for allocation-safe log calls.
+```csharp
+public class UDBase.Utils.StringFunctor
+
+```
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `String` | ToString() |  | 
+
+
 ## `TextUtils`
 
 Utils for text processing

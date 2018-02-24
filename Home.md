@@ -4,6 +4,11 @@
 
 - [`BuildType`](UDBase.Common#buildtype)
 
+## [UDBase.Controllers.AnalyticsSystem](UDBase.Controllers.AnalyticsSystem)
+
+- [`IAnalytics`](UDBase.Controllers.AnalyticsSystem#ianalytics)
+- [`UnityAnalyticsController`](UDBase.Controllers.AnalyticsSystem#unityanalyticscontroller)
+
 ## [UDBase.Controllers.AudioSystem](UDBase.Controllers.AudioSystem)
 
 - [`Audio`](UDBase.Controllers.AudioSystem#audio)
@@ -209,6 +214,7 @@
 - [`NetUtils`](UDBase.Utils#netutils)
 - [`PlayerPrefsUtils`](UDBase.Utils#playerprefsutils)
 - [`RandomUtils`](UDBase.Utils#randomutils)
+- [`StringFunctor`](UDBase.Utils#stringfunctor)
 - [`TextUtils`](UDBase.Utils#textutils)
 - [`TweenHelper`](UDBase.Utils#tweenhelper)
 - [`WebClient`](UDBase.Utils#webclient)

@@ -18,7 +18,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | LoadScene(`String` sceneName, `Action` callback) |  | 
+| `void` | LoadScene(`String` sceneName, `Action<String>` callback) |  | 
 
 
 ## `AsyncSceneLoader`

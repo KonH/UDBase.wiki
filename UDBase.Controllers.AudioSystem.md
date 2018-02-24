@@ -21,7 +21,7 @@ Static Fields
 AudioController changes volume and mute settings within current session
 ```csharp
 public class UDBase.Controllers.AudioSystem.AudioController
-    : ILogContext, IAudio, IInitializable
+    : IInitializable, ILogContext, IAudio
 
 ```
 
@@ -113,7 +113,7 @@ Methods
 SaveAudioController is AudioController decorator for saving volume and mute parameters between sessions using ISave
 ```csharp
 public class UDBase.Controllers.AudioSystem.SaveAudioController
-    : IAudio, IInitializable
+    : IInitializable, IAudio
 
 ```
 
