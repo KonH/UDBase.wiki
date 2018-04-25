@@ -39,6 +39,7 @@ Methods
 | `void` | AddHeader(`UnityWebRequest` request, `String` name, `String` value) | Add given header to request | 
 | `void` | AddHeaders(`UnityWebRequest` request, `Dictionary<String, String>` headers) | Add given headers to request | 
 | `String` | CreateBasicAuthorization(`String` userName, `String` userPassword) | Creates the basic authorization header value by user name and password | 
+| `void` | Initialize(`ILog` log) | Init with dependencies | 
 | `void` | SendDeleteRequest(`String` url, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) | Sends the delete request | 
 | `void` | SendGetRequest(`String` url, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) | Sends the get request | 
 | `void` | SendJsonPostRequest(`String` url, `String` data, `Single` timeout = 10, `Dictionary<String, String>` headers = null, `Action<Response>` onComplete = null) | Sends the post request with 'application/json' contentType | 
@@ -117,6 +118,7 @@ Static Methods
 | `String` | EnsureString(`String` value) | Returns given value or non-null empty string if value is null | 
 | `Boolean` | EqualsIgnoreWhitespaces(`String` leftStr, `String` rightStr, `StringComparison` comparison = Ordinal) | Check given strings is equals without all white-spaces and control chars inside | 
 | `String` | RemoveWhitespaces(`String` str) | Remove all white-spaces and control chars from given string | 
+| `String` | TrimFileContent(`String` text) | Trim all begin/end empty chars and possible byte order mark in file content start  https://en.wikipedia.org/wiki/Byte_order_mark | 
 | `String` | TrimQuotes(`String` text) | Trim all single and double quotes from given string | 
 
 

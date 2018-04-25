@@ -22,7 +22,7 @@ Methods
 
 ```csharp
 public class UDBase.UI.Common.CustomOverlayFactory
-    : IFactory, IFactory<GameObject, UIOverlay>
+    : IFactory<GameObject, UIOverlay>, IFactory
 
 ```
 
@@ -84,7 +84,7 @@ Methods
 
 ```csharp
 public class UDBase.UI.Common.OverlayFactory
-    : Factory<GameObject, UIOverlay>, IValidatable, IFactory, IPlaceholderFactory, IFactory<GameObject, UIOverlay>
+    : Factory<GameObject, UIOverlay>, IPlaceholderFactory, IValidatable, IFactory<GameObject, UIOverlay>, IFactory
 
 ```
 
@@ -123,7 +123,7 @@ Properties
 Controller to play animation combinations on UI element
 ```csharp
 public class UDBase.UI.Common.UIAnimationController
-    : MonoBehaviour, IClearAnimation, IHideAnimation, IShowAnimation
+    : MonoBehaviour, IShowAnimation, IHideAnimation, IClearAnimation
 
 ```
 
@@ -211,7 +211,7 @@ Static Fields
 Set element visibility from transparent to solid when shown
 ```csharp
 public class UDBase.UI.Common.UIFadeAnimation
-    : UIShowHideAnimation, IClearAnimation, IHideAnimation, IShowAnimation
+    : UIShowHideAnimation, IShowAnimation, IHideAnimation, IClearAnimation
 
 ```
 
@@ -273,7 +273,7 @@ Methods
 Move element with given offset when shown
 ```csharp
 public class UDBase.UI.Common.UIMoveAnimation
-    : UIShowHideAnimation, IClearAnimation, IHideAnimation, IShowAnimation
+    : UIShowHideAnimation, IShowAnimation, IHideAnimation, IClearAnimation
 
 ```
 
@@ -327,7 +327,7 @@ Methods
 Scale element from zero to original when shown
 ```csharp
 public class UDBase.UI.Common.UIScaleAnimation
-    : UIShowHideAnimation, IClearAnimation, IHideAnimation, IShowAnimation
+    : UIShowHideAnimation, IShowAnimation, IHideAnimation, IClearAnimation
 
 ```
 
@@ -354,7 +354,7 @@ Methods
 Base class for full-cycle animations
 ```csharp
 public abstract class UDBase.UI.Common.UIShowHideAnimation
-    : MonoBehaviour, IClearAnimation, IHideAnimation, IShowAnimation
+    : MonoBehaviour, IShowAnimation, IHideAnimation, IClearAnimation
 
 ```
 

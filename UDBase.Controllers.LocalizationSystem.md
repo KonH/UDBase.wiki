@@ -130,7 +130,7 @@ Methods
 Localization source which uses CSV file in format:  first line header: ignored; language_name_0; ...; language_name_N;  (language_name = UnityEngine.SystemLanguage name)  next lines: key; value_for_language_0; ...; value_for_language_N;
 ```csharp
 public class UDBase.Controllers.LocalizationSystem.SingleLocaleParser
-    : ILogContext, ILocaleParser
+    : ILocaleParser, ILogContext
 
 ```
 

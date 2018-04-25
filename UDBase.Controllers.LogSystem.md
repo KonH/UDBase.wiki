@@ -3,7 +3,7 @@
 Debug button position
 ```csharp
 public enum UDBase.Controllers.LogSystem.ButtonPosition
-    : Enum, IComparable, IConvertible, IFormattable
+    : Enum, IComparable, IFormattable, IConvertible
 
 ```
 

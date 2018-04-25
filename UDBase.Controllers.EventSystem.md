@@ -3,7 +3,7 @@
 Default event controller
 ```csharp
 public class UDBase.Controllers.EventSystem.EventController
-    : ILogContext, IEvent
+    : IEvent, ILogContext
 
 ```
 

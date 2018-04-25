@@ -55,7 +55,8 @@ Methods
 | `void` | AddEmptyLogger() |  | 
 | `void` | AddEvents() |  | 
 | `void` | AddInMemorySave() |  | 
-| `void` | AddJsonConfig(`JsonSettings` settings) |  | 
+| `void` | AddJsonNetworkConfig(`JsonNetworkSettings` settings) |  | 
+| `void` | AddJsonResourcesConfig(`JsonSettings` settings) |  | 
 | `void` | AddJsonSave(`JsonSettings` settings) |  | 
 | `void` | AddLocalization(`Settings` settings) |  | 
 | `void` | AddLocalLeaderboard() |  | 

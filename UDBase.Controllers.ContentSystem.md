@@ -3,7 +3,7 @@
 Content loader, which used asset bundles as content source
 ```csharp
 public class UDBase.Controllers.ContentSystem.AssetBundleContentController
-    : ILogContext, IContent
+    : IContent, ILogContext
 
 ```
 
@@ -48,7 +48,7 @@ Methods
 Asset bundle mode
 ```csharp
 public enum UDBase.Controllers.ContentSystem.AssetBundleMode
-    : Enum, IComparable, IConvertible, IFormattable
+    : Enum, IComparable, IFormattable, IConvertible
 
 ```
 
@@ -224,7 +224,7 @@ Methods
 Content load type
 ```csharp
 public enum UDBase.Controllers.ContentSystem.ContentLoadType
-    : Enum, IComparable, IConvertible, IFormattable
+    : Enum, IComparable, IFormattable, IConvertible
 
 ```
 

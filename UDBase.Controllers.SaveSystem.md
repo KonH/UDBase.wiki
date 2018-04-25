@@ -3,7 +3,7 @@
 ISave implementation, which used JSON file with FullSerializer.  File with name from settings is saved to Application.persistantDataPath.
 ```csharp
 public class UDBase.Controllers.SaveSystem.FsJsonDataSave
-    : ILogContext, ISave
+    : ISave, ILogContext
 
 ```
 

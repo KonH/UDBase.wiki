@@ -38,7 +38,7 @@ Properties
 Time controller uses remote server.  Supported response format: "2016-12-25T14:12:33+00:00"  Reference implementation is here: https://github.com/KonH/DotNetCoreTimeServer
 ```csharp
 public class UDBase.Controllers.UTime.NetworkTime
-    : ILogContext, ITime
+    : ITime, ILogContext
 
 ```
 

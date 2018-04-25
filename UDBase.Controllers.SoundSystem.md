@@ -20,7 +20,7 @@ Methods
 Default sound controller
 ```csharp
 public class UDBase.Controllers.SoundSystem.SoundController
-    : ILogContext, ISound
+    : ISound, ILogContext
 
 ```
 

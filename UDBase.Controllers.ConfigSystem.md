@@ -6,12 +6,55 @@ public class UDBase.Controllers.ConfigSystem.Config
 
 ```
 
-## `FsJsonResourcesConfig`
+## `FsJsonBaseConfig`
 
-Config controller, which uses JSON file serialization via Fullserializer
+Base fsJson config class for code reusage purposes
 ```csharp
-public class UDBase.Controllers.ConfigSystem.FsJsonResourcesConfig
+public abstract class UDBase.Controllers.ConfigSystem.FsJsonBaseConfig
     : IConfig, ILogContext
+
+```
+
+Fields
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `ILog` | _log |  | 
+
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `void` | AddNode(`Type` type, `String` name) |  | 
+| `T` | GetNode() |  | 
+| `void` | InitNodes(`List<ConfigItem>` nodes) |  | 
+| `Boolean` | IsReady() |  | 
+| `void` | LoadContent(`String` configContent) |  | 
+
+
+## `FsJsonDataConfig`
+
+Config fallback controller, which uses JSON file (located in Application.persistentDataPath) serialization via Fullserializer
+```csharp
+public class UDBase.Controllers.ConfigSystem.FsJsonDataConfig
+    : FsJsonBaseConfig, IConfig, ILogContext
+
+```
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Boolean` | IsReady() |  | 
+
+
+## `FsJsonNetworkConfig`
+
+Config controller, which uses JSON file (located on remote web server), serialized via Fullserializer
+```csharp
+public class UDBase.Controllers.ConfigSystem.FsJsonNetworkConfig
+    : FsJsonBaseConfig, IConfig, ILogContext, IInitializable
 
 ```
 
@@ -20,7 +63,18 @@ Methods
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `T` | GetNode() |  | 
+| `void` | Initialize() |  | 
+| `Boolean` | IsReady() |  | 
 
+
+## `FsJsonResourcesConfig`
+
+Config controller, which uses JSON file (located in Resources) serialization via Fullserializer
+```csharp
+public class UDBase.Controllers.ConfigSystem.FsJsonResourcesConfig
+    : FsJsonBaseConfig, IConfig, ILogContext
+
+```
 
 ## `IConfig`
 
@@ -35,6 +89,7 @@ Methods
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `T` | GetNode() |  | 
+| `Boolean` | IsReady() | Is current config instance ready to use | 
 
 
 ## `IConfigSource`
