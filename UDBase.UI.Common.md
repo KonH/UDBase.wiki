@@ -203,7 +203,7 @@ Static Fields
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `List<UIElement>` | Instances |  | 
+| `HashSet<UIElement>` | Instances |  | 
 
 
 ## `UIFadeAnimation`
@@ -235,7 +235,7 @@ Methods
 
 ## `UIManager`
 
-UI system is based on Unity UI and provides you methods of interacting with grouped interface elements which can contain animations.  With UIManager you can show overlays and dialogs and also switch elements visibility: all or by its group.  You can specify key command to Show/Hide elements using ShowHideToggle field.  UIManager is created by request if it is not exist on scene before.  To show overlay/dialog you need to add* UICanvas* component to your canvas, that will show that elements, or assign it directly.
+UI system is based on Unity UI and provides you methods of interacting with grouped interface elements which can contain animations.  With UIManager you can show overlays and dialogs and also switch elements visibility: all or by its group.  You can specify key command to Show/Hide elements using ShowHideToggle field.  UIManager is created by request if it is not exist on scene before.  To show overlay/dialog you need to add *UICanvas* component to your canvas, that will show that elements, or assign it directly.
 ```csharp
 public class UDBase.UI.Common.UIManager
     : MonoBehaviour
