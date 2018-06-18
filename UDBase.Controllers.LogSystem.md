@@ -60,6 +60,7 @@ Methods
 | `void` | AssertFormat(`ILogContext` context, `String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4) |  | 
 | `void` | AssertFormat(`ILogContext` context, `String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4, `T5` arg5) |  | 
 | `void` | AssertFormat(`ILogContext` context, `String` msg, `Object[]` args) |  | 
+| `ULogger` | CreateLogger(`ILogContext` context) |  | 
 | `void` | Error(`ILogContext` context, `String` msg) |  | 
 | `void` | ErrorFormat(`ILogContext` context, `String` msg, `T1` arg1) |  | 
 | `void` | ErrorFormat(`ILogContext` context, `String` msg, `T1` arg1, `T2` arg2) |  | 
@@ -92,7 +93,7 @@ Methods
 
 ## `ILog`
 
-Log interface without additional allocation when less then 5 parameters is used.  To use ILog you need to use ILogContext object, which specify area of logging and allow you to filter logs at runtime.  Notes:  All these boilerplate is required to avoid additional allocation for params usage.  Generics is required to avoid boxing in valye type cases.
+Log interface without additional allocation when less then 5 parameters is used.  To use ILog you need to use ILogContext object, which specify area of logging and allow you to filter logs at runtime.  Also, you can create ULogger for shorter logging calls.  Notes:  All these boilerplate is required to avoid additional allocation for params usage.  Generics is required to avoid boxing in valye type cases.
 ```csharp
 public interface UDBase.Controllers.LogSystem.ILog
 
@@ -109,6 +110,7 @@ Methods
 | `void` | AssertFormat(`ILogContext` context, `String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4) | Log assert with given context | 
 | `void` | AssertFormat(`ILogContext` context, `String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4, `T5` arg5) | Log assert with given context | 
 | `void` | AssertFormat(`ILogContext` context, `String` msg, `Object[]` args) | Log assert with given context | 
+| `ULogger` | CreateLogger(`ILogContext` context) | Creates logger for shorter calls to ILog | 
 | `void` | Error(`ILogContext` context, `String` msg) | Log error with given context | 
 | `void` | ErrorFormat(`ILogContext` context, `String` msg, `T1` arg1) | Log error with given context | 
 | `void` | ErrorFormat(`ILogContext` context, `String` msg, `T1` arg1, `T2` arg2) | Log error with given context | 
@@ -141,7 +143,7 @@ Methods
 
 ## `ILogContext`
 
-Interface to use ILog methods.  If you need logs for specific class, you can simply derive from it.  If you need some common context or required logs in static methods, you can use static class instance for it.  This interface is required only for ClassTypeReference filtering.
+Interface to use ILog methods.  If you need logs for specific class, you can simply derive from it.  If you need some common context or required logs in static methods, you can use static class instance for it.  This interface is required only for ClassTypeReference filtering.  Also, you can use ULogger for shorter calls to ILog.
 ```csharp
 public interface UDBase.Controllers.LogSystem.ILogContext
 
@@ -161,6 +163,55 @@ Fields
 | --- | --- | --- | 
 | `ClassTypeReference` | Context | Current log context | 
 | `Boolean` | Enabled | Is logs enabled for current context? | 
+
+
+## `ULogger`
+
+Logger provides shorter version of logging, can be created by ILog.CreateLogger.  Notes:  All these boilerplate is required to avoid additional allocation for params usage.  Generics is required to avoid boxing in valye type cases.
+```csharp
+public struct UDBase.Controllers.LogSystem.ULogger
+
+```
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `void` | Assert(`String` msg) | Log assert with current context | 
+| `void` | AssertFormat(`String` msg, `T1` arg1) | Log assert with current context | 
+| `void` | AssertFormat(`String` msg, `T1` arg1, `T2` arg2) | Log assert with current context | 
+| `void` | AssertFormat(`String` msg, `T1` arg1, `T2` arg2, `T3` arg3) | Log assert with current context | 
+| `void` | AssertFormat(`String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4) | Log assert with current context | 
+| `void` | AssertFormat(`String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4, `T5` arg5) | Log assert with current context | 
+| `void` | AssertFormat(`String` msg, `Object[]` args) | Log assert with current context | 
+| `void` | Error(`String` msg) | Log error with current context | 
+| `void` | ErrorFormat(`String` msg, `T1` arg1) | Log error with current context | 
+| `void` | ErrorFormat(`String` msg, `T1` arg1, `T2` arg2) | Log error with current context | 
+| `void` | ErrorFormat(`String` msg, `T1` arg1, `T2` arg2, `T3` arg3) | Log error with current context | 
+| `void` | ErrorFormat(`String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4) | Log error with current context | 
+| `void` | ErrorFormat(`String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4, `T5` arg5) | Log error with current context | 
+| `void` | ErrorFormat(`String` msg, `Object[]` args) | Log error with current context | 
+| `void` | Exception(`String` msg) | Log exception with current context | 
+| `void` | ExceptionFormat(`String` msg, `T1` arg1) | Log exception with current context | 
+| `void` | ExceptionFormat(`String` msg, `T1` arg1, `T2` arg2) | Log exception with current context | 
+| `void` | ExceptionFormat(`String` msg, `T1` arg1, `T2` arg2, `T3` arg3) | Log exception with current context | 
+| `void` | ExceptionFormat(`String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4) | Log exception with current context | 
+| `void` | ExceptionFormat(`String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4, `T5` arg5) | Log exception with current context | 
+| `void` | ExceptionFormat(`String` msg, `Object[]` args) | Log exception with current context | 
+| `void` | Message(`String` msg) | Log message with current context | 
+| `void` | MessageFormat(`String` msg, `T1` arg1) | Log message with current context | 
+| `void` | MessageFormat(`String` msg, `T1` arg1, `T2` arg2) | Log message with current context | 
+| `void` | MessageFormat(`String` msg, `T1` arg1, `T2` arg2, `T3` arg3) | Log message with current context | 
+| `void` | MessageFormat(`String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4) | Log message with current context | 
+| `void` | MessageFormat(`String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4, `T5` arg5) | Log message with current context | 
+| `void` | MessageFormat(`String` msg, `Object[]` args) | Log message with current context | 
+| `void` | Warning(`String` msg) | Log warning with current context | 
+| `void` | WarningFormat(`String` msg, `T1` arg1) | Log warning with current context | 
+| `void` | WarningFormat(`String` msg, `T1` arg1, `T2` arg2) | Log warning with current context | 
+| `void` | WarningFormat(`String` msg, `T1` arg1, `T2` arg2, `T3` arg3) | Log warning with current context | 
+| `void` | WarningFormat(`String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4) | Log warning with current context | 
+| `void` | WarningFormat(`String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4, `T5` arg5) | Log warning with current context | 
+| `void` | WarningFormat(`String` msg, `Object[]` args) | Log warning with current context | 
 
 
 ## `UnityLog`
@@ -183,6 +234,7 @@ Methods
 | `void` | AssertFormat(`ILogContext` context, `String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4) |  | 
 | `void` | AssertFormat(`ILogContext` context, `String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4, `T5` arg5) |  | 
 | `void` | AssertFormat(`ILogContext` context, `String` msg, `Object[]` args) |  | 
+| `ULogger` | CreateLogger(`ILogContext` context) |  | 
 | `void` | Error(`ILogContext` context, `String` msg) |  | 
 | `void` | ErrorFormat(`ILogContext` context, `String` msg, `T1` arg1) |  | 
 | `void` | ErrorFormat(`ILogContext` context, `String` msg, `T1` arg1, `T2` arg2) |  | 
@@ -233,6 +285,7 @@ Methods
 | `void` | AssertFormat(`ILogContext` context, `String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4) |  | 
 | `void` | AssertFormat(`ILogContext` context, `String` msg, `T1` arg1, `T2` arg2, `T3` arg3, `T4` arg4, `T5` arg5) |  | 
 | `void` | AssertFormat(`ILogContext` context, `String` msg, `Object[]` args) |  | 
+| `ULogger` | CreateLogger(`ILogContext` context) |  | 
 | `void` | Error(`ILogContext` context, `String` msg) |  | 
 | `void` | ErrorFormat(`ILogContext` context, `String` msg, `T1` arg1) |  | 
 | `void` | ErrorFormat(`ILogContext` context, `String` msg, `T1` arg1, `T2` arg2) |  | 

@@ -20,6 +20,7 @@ Fields
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `ILog` | _log |  | 
+| `ULogger` | _logger |  | 
 
 
 Methods

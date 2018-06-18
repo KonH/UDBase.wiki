@@ -88,6 +88,7 @@
 - [`ILog`](UDBase.Controllers.LogSystem#ilog)
 - [`ILogContext`](UDBase.Controllers.LogSystem#ilogcontext)
 - [`LogNode`](UDBase.Controllers.LogSystem#lognode)
+- [`ULogger`](UDBase.Controllers.LogSystem#ulogger)
 - [`UnityLog`](UDBase.Controllers.LogSystem#unitylog)
 - [`VisualLog`](UDBase.Controllers.LogSystem#visuallog)
 
