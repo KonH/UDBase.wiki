@@ -197,6 +197,7 @@ Methods
 | `void` | Hide() | Hide element with assigned animations | 
 | `void` | Init(`IEvent` events) | Init with dependencies | 
 | `void` | Show() | Show element with assigned animations | 
+| `void` | Switch() | Shows element, if it is hidden and opposite | 
 
 
 Static Fields
@@ -260,12 +261,12 @@ Methods
 | `void` | Init(`Settings` settings, `OverlayFactory` overlayFactory, `List<IContent>` loaders, `ILog` log) | Init with dependencies | 
 | `void` | Show(`String` group) | Show UI elements of the specified group | 
 | `void` | ShowAll() | Shows all UI elements | 
-| `void` | ShowDialog(`ContentId` content, `Action` onOk, `Action` onCancel) | Shows the dialog with positive and negative callbacks | 
-| `void` | ShowDialog(`ContentId` content, `Action<Boolean>` callback) | Shows the dialog with positive and negative callbacks | 
-| `void` | ShowDialog(`GameObject` prefab, `Action` onOk, `Action` onCancel) | Shows the dialog with positive and negative callbacks | 
-| `void` | ShowDialog(`GameObject` prefab, `Action<Boolean>` callback) | Shows the dialog with positive and negative callbacks | 
-| `void` | ShowOverlay(`ContentId` content, `Action` callback) | Shows the overlay with closing callback | 
-| `void` | ShowOverlay(`GameObject` prefab, `Action` callback) | Shows the overlay with closing callback | 
+| `void` | ShowDialog(`ContentId` content, `Action` onOk, `Action` onCancel, `Action<GameObject>` init = null) | Shows the dialog with positive and negative callbacks | 
+| `void` | ShowDialog(`ContentId` content, `Action<Boolean>` callback, `Action<GameObject>` init = null) | Shows the dialog with positive and negative callbacks | 
+| `void` | ShowDialog(`GameObject` prefab, `Action` onOk, `Action` onCancel, `Action<GameObject>` init = null) | Shows the dialog with positive and negative callbacks | 
+| `void` | ShowDialog(`GameObject` prefab, `Action<Boolean>` callback, `Action<GameObject>` init = null) | Shows the dialog with positive and negative callbacks | 
+| `void` | ShowOverlay(`ContentId` content, `Action` callback, `Action<GameObject>` init = null) | Shows the overlay with closing callback | 
+| `void` | ShowOverlay(`GameObject` prefab, `Action` callback, `Action<GameObject>` init = null) | Shows the overlay with closing callback | 
 
 
 ## `UIMoveAnimation`

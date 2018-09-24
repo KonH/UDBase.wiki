@@ -198,8 +198,13 @@
 - [`UIShowHideAnimation`](UDBase.UI.Common#uishowhideanimation)
 - [`UIStateButton`](UDBase.UI.Common#uistatebutton)
 
+## [UDBase.UI.Custom](UDBase.UI.Custom)
+
+- [`AppVersionText`](UDBase.UI.Custom#appversiontext)
+
 ## [UDBase.Utils](UDBase.Utils)
 
+- [`DictUtils`](UDBase.Utils#dictutils)
 - [`IOTool`](UDBase.Utils#iotool)
 - [`NetUtils`](UDBase.Utils#netutils)
 - [`PlayerPrefsUtils`](UDBase.Utils#playerprefsutils)

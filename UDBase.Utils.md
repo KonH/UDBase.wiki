@@ -1,3 +1,18 @@
+## `DictUtils`
+
+Common dictionary utils
+```csharp
+public static class UDBase.Utils.DictUtils
+
+```
+
+Static Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `TValue` | GetOrDefault(this `Dictionary<TKey, TValue>` dict, `TKey` key) |  | 
+
+
 ## `IOTool`
 
 Input/output helpers
@@ -84,7 +99,10 @@ Static Methods
 | --- | --- | --- | 
 | `T` | GetEnumValue() |  | 
 | `T` | GetItem(`List<T>` items) |  | 
+| `TValue` | GetItem(`Dictionary<TKey, TValue>` items) |  | 
 | `T` | GetItem(`T[]` items) |  | 
+| `T` | GetItem(`List<T>` items, `List<Single>` weights) |  | 
+| `T` | GetItem(`T[]` items, `Single[]` weights) |  | 
 | `Int32` | RangeExcluded(`Int32` min, `Int32` max, `Int32[]` exclusions) | Returns random value in [min, max] interval without exclusion items  Throws InvalidOperationException when all items is excluded | 
 
 
